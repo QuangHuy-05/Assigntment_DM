@@ -70,7 +70,4 @@ if __name__ == "__main__":
         SAMPLE_SIZE         
     )
     print(f"--- Hoan thanh Buoc 5 (Da luu file: {TSNE_PLOT_FILE}) ---")
-    print("\n(Da bo qua Buoc 5. Mo main.py de bat lai neu can.)")
-
-
     print("\n===== QUY TRINH HOAN TAT! =====")
