@@ -14,7 +14,7 @@ except ImportError as e:
     sys.exit(1) # Dung chuong trinh
 # ====================================================================
 # 1. Ten file
-INPUT_FILE = 'dataset/spotify.csv' # Ten file dau vao (co the co thu muc)
+INPUT_FILE = 'dataset/spotify_clean_with_date.csv' # Ten file dau vao (co the co thu muc)
 K_PLOT_FILE = 'visual/k_selection_metrics.png'
 ANALYSIS_FILE = 'dataset/cluster_analysis_final.csv'
 FULL_DATA_FILE = 'spotify_with_clusters_full.csv'
@@ -23,7 +23,7 @@ TSNE_PLOT_FILE = 'visual/cluster_visualization_tsne.png'
 
 # 2. Tham so mo hinh
 OPTIMAL_K = 10     
-SAMPLE_SIZE = 10000   
+SAMPLE_SIZE = 10000 
 
 # ====================================================================
 
